@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Método Redox</title>
+    <link rel="stylesheet" href="Global.css">
+    <link rel="stylesheet" href="Style3.css">
+    <script src="Java2.js" defer></script>
+</head>
+<body>
+    <nav class="mini-nav" aria-label="Menú principal">
+        <a href="index.html">Volver al inicio</a>
+    </nav>
+
+    <main>
+        <h2>Reacción redox seleccionada:</h2>
+        <p id="reaccionAleatoria"></p>
+
+        <div class="ecuacion">
+            <div class="inputs">
+                <input type="text" placeholder="Reactivo 1">
+                <span>+</span>
+                <input type="text" placeholder="Reactivo 2">
+                <span>→</span>
+                <input type="text" placeholder="Producto">
+            </div>
+
+            <div class="labels">
+                <span>Reactivo</span>
+                <span>Reactivo</span>
+                <span>Producto</span>
+            </div>
+
+            <button id="verificar">Verificar</button>
+            <button id="btnPizarra" aria-pressed="false">Añadir pizarra</button>
+            <p id="resultado"></p>
+
+            <div id="zonaPizarra" aria-live="polite"></div>
+        </div>
+    </main>
+</body>
+</html>

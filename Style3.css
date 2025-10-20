@@ -1,0 +1,159 @@
+.mini-nav {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    padding: 10px 16px;
+    background: #ffffffcc;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    width: fit-content;
+    margin: 16px;
+}
+
+.mini-nav a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+.mini-nav a:hover {
+    background: #f0f0f0;
+}
+
+main { 
+    padding: 16px; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#reaccionAleatoria {
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 12px;
+    color: #111;
+}
+
+.ecuacion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+.inputs {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.inputs input {
+    width: 100px;
+    padding: 6px;
+    border: none;
+    border-bottom: 2px solid #333;
+    background: transparent;
+    text-align: center;
+    font-size: 1rem;
+    outline: none;
+}
+
+.inputs span {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.labels {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    font-size: 0.9rem;
+    color: #444;
+}
+
+#verificar, #btnPizarra {
+    margin-top: 16px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    color: white;
+}
+
+#verificar {
+    background: #c0392b; /* Rojo vino para distinguir del verde del tanteo */
+}
+#verificar:hover {
+    background: #a93226;
+}
+
+#btnPizarra {
+    background: #8e44ad; /* Púrpura */
+}
+#btnPizarra:hover {
+    background: #6c3483;
+}
+
+#zonaPizarra {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.pizarra {
+    border: 2px solid #333;
+    border-radius: 10px;
+    background: #fff;
+    cursor: crosshair;
+}
+
+.pizarra-controles {
+    display: flex;
+    gap: 10px;
+}
+
+.pizarra-controles button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.pizarra-controles button:nth-child(1) {
+    background: #ffc107;
+}
+.pizarra-controles button:nth-child(1):hover {
+    background: #e0a800;
+}
+
+.pizarra-controles button:nth-child(2) {
+    background: #17a2b8;
+    color: white;
+}
+.pizarra-controles button:nth-child(2):hover {
+    background: #138496;
+}
+
+.pizarra-controles button:nth-child(3) {
+    background: #dc3545;
+    color: white;
+}
+.pizarra-controles button:nth-child(3):hover {
+    background: #b02a37;
+}
+
+#resultado {
+    font-weight: 600;
+    margin-top: 10px;
+}
